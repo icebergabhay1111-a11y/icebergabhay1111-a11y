@@ -6,7 +6,7 @@
 
 I’m building two things I’d want to use myself: a safety app that notices when a journey goes off plan, and physics simulations you can learn by playing with.
 
-[Play Station 40.4 FM](https://paper-crane-pvt.pages.dev) · [Explore my repositories](https://github.com/icebergabhay1111-a11y?tab=repositories)
+[Play Station 40.4 FM](https://euphonious-torte-2ce678.netlify.app/) · [Explore my repositories](https://github.com/icebergabhay1111-a11y?tab=repositories)
 
 ## On my desk
 
@@ -20,6 +20,14 @@ I’m building two things I’d want to use myself: a safety app that notices wh
 | --- | --- |
 | **Station 40.4 FM** | Shreyas and I turned a 404 page into a haunted radio receiver. Tune the dial and solve the puzzles hidden in the static. [Source code](https://github.com/icebergabhay1111-a11y/ERROR-404-) |
 | **Legal metrology certificate verification** | I tested how well OCR tools recovered text from sample images. Our team reached the final round of VIT’s internal Smart India Hackathon. [Source code](https://github.com/icebergabhay1111-a11y/legal-metrology-certificate-verification) |
+
+## Certifications & achievements
+
+| Recognition | Issuer | Date |
+| --- | --- | --- |
+| **404 Hackathon — Certificate of Participation** · Team Captain, Goofing Squad | haX.baby | December 2026 |
+
+Led a two-person team that shipped [The Dead Air Receiver — Station 40.4 FM](https://github.com/icebergabhay1111-a11y/ERROR-404-) during the 24-hour online hackathon (29–30 November 2026). The certificate recognizes a verified project submission; the event reported 15,000+ registrations worldwide. [Live project](https://euphonious-torte-2ce678.netlify.app/forcast).
 
 ## What I work with
 
